@@ -1,0 +1,357 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout 
+  title="Contact - Mad2Moi Blog"
+  description="Contactez-nous pour toute question sur l'exploration érotique, le BDSM, le libertinage ou le bien-être sexuel. Notre équipe est là pour vous aider."
+>
+  <!-- Hero Section -->
+  <section class="relative py-20 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-secondary-900 via-primary-900 to-secondary-800">
+      <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cg fill="%23ec4899" fill-opacity="0.05"%3E%3Ccircle cx="30" cy="30" r="2"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-30"></div>
+    </div>
+    
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-5xl md:text-6xl font-bold text-white mb-6 font-elegant text-glow">
+        Contactez <span class="text-primary-400">Mad2Moi Blog</span>
+      </h1>
+      <p class="text-xl text-secondary-300 mb-8 max-w-3xl mx-auto leading-relaxed">
+        Vous avez des questions sur l'exploration érotique, le BDSM, le libertinage ou le bien-être sexuel ? 
+        Notre équipe d'experts est là pour vous aider et vous accompagner dans votre découverte.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="py-20 bg-gradient-to-b from-secondary-900 to-secondary-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Contact Information -->
+        <div>
+          <h2 class="text-3xl font-bold text-white mb-8 font-elegant">Informations de Contact</h2>
+          
+          <div class="space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg flex items-center justify-center flex-shrink-0">
+                <span class="text-2xl">📧</span>
+              </div>
+              <div>
+                <h3 class="text-white font-semibold mb-2">Email</h3>
+                <p class="text-secondary-300">contact@mad2moi-blog.com</p>
+                <p class="text-sm text-secondary-400">Réponse sous 24-48h</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-gradient-to-br from-sensual-500 to-sensual-700 rounded-lg flex items-center justify-center flex-shrink-0">
+                <span class="text-2xl">💬</span>
+              </div>
+              <div>
+                <h3 class="text-white font-semibold mb-2">Support</h3>
+                <p class="text-secondary-300">support@mad2moi-blog.com</p>
+                <p class="text-sm text-secondary-400">Aide technique et questions</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-gradient-to-br from-secondary-500 to-secondary-700 rounded-lg flex items-center justify-center flex-shrink-0">
+                <span class="text-2xl">📱</span>
+              </div>
+              <div>
+                <h3 class="text-white font-semibold mb-2">Réseaux Sociaux</h3>
+                <p class="text-secondary-300">@Mad2MoiBlog</p>
+                <p class="text-sm text-secondary-400">Twitter, Instagram, YouTube</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- FAQ Quick Answers -->
+          <div class="mt-12 p-6 bg-secondary-800/50 rounded-xl border border-secondary-700/30">
+            <h3 class="text-white font-semibold mb-4">Questions Fréquentes</h3>
+            <div class="space-y-4">
+              <div>
+                <h4 class="text-primary-400 font-medium mb-2">Comment débuter en BDSM en toute sécurité ?</h4>
+                <p class="text-secondary-300 text-sm leading-relaxed">
+                  Commencez par l'éducation et la communication. Établissez des limites claires, 
+                  utilisez un système de signaux d'arrêt, et commencez progressivement avec des pratiques douces.
+                </p>
+              </div>
+              <div>
+                <h4 class="text-primary-400 font-medium mb-2">Le libertinage est-il fait pour moi ?</h4>
+                <p class="text-secondary-300 text-sm leading-relaxed">
+                  Posez-vous ces questions : Êtes-vous à l'aise avec l'idée que votre partenaire 
+                  ait des relations avec d'autres ? Avez-vous une communication ouverte ?
+                </p>
+              </div>
+              <div>
+                <h4 class="text-primary-400 font-medium mb-2">Comment parler de mes fantasmes ?</h4>
+                <p class="text-secondary-300 text-sm leading-relaxed">
+                  Choisissez un moment calme et privé. Commencez par des fantasmes doux et 
+                  progressez progressivement. Utilisez des phrases comme "J'aimerais explorer..."
+                </p>
+              </div>
+            </div>
+            <div class="mt-4 pt-4 border-t border-secondary-700/30">
+              <a href="/faq" class="text-primary-400 hover:text-primary-300 text-sm underline">
+                Voir toutes les réponses →
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Contact Form -->
+        <div class="card-sensual">
+          <h2 class="text-2xl font-bold text-white mb-6 font-elegant">Envoyez-nous un Message</h2>
+          
+          <form class="space-y-6" id="contact-form">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label for="firstName" class="block text-white font-medium mb-2">Prénom *</label>
+                <input
+                  type="text"
+                  id="firstName"
+                  name="firstName"
+                  required
+                  class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent text-white placeholder-white/60 backdrop-blur-sm transition-all duration-200"
+                  placeholder="Votre prénom"
+                />
+              </div>
+              
+              <div>
+                <label for="lastName" class="block text-white font-medium mb-2">Nom *</label>
+                <input
+                  type="text"
+                  id="lastName"
+                  name="lastName"
+                  required
+                  class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent text-white placeholder-white/60 backdrop-blur-sm transition-all duration-200"
+                  placeholder="Votre nom"
+                />
+              </div>
+            </div>
+            
+            <div>
+              <label for="email" class="block text-white font-medium mb-2">Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent text-white placeholder-white/60 backdrop-blur-sm transition-all duration-200"
+                placeholder="votre.email@exemple.com"
+              />
+            </div>
+            
+            <div>
+              <label for="subject" class="block text-white font-medium mb-2">Sujet *</label>
+              <select
+                id="subject"
+                name="subject"
+                required
+                class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent text-white backdrop-blur-sm transition-all duration-200"
+              >
+                <option value="" class="bg-secondary-800 text-white">Choisissez un sujet</option>
+                <option value="general" class="bg-secondary-800 text-white">Question générale</option>
+                <option value="bdsm" class="bg-secondary-800 text-white">BDSM et pratiques</option>
+                <option value="libertinage" class="bg-secondary-800 text-white">Libertinage</option>
+                <option value="roleplay" class="bg-secondary-800 text-white">Roleplay</option>
+                <option value="sex-toys" class="bg-secondary-800 text-white">Sex Toys</option>
+                <option value="communication" class="bg-secondary-800 text-white">Communication sexuelle</option>
+                <option value="safety" class="bg-secondary-800 text-white">Sécurité et consentement</option>
+                <option value="technical" class="bg-secondary-800 text-white">Problème technique</option>
+                <option value="other" class="bg-secondary-800 text-white">Autre</option>
+              </select>
+            </div>
+            
+            <div>
+              <label for="message" class="block text-white font-medium mb-2">Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                required
+                class="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent text-white placeholder-white/60 backdrop-blur-sm transition-all duration-200 resize-none"
+                placeholder="Décrivez votre question ou votre demande en détail..."
+              ></textarea>
+            </div>
+            
+            <div class="flex items-start gap-3">
+              <input
+                type="checkbox"
+                id="privacy"
+                name="privacy"
+                required
+                class="mt-1 w-4 h-4 text-primary-600 bg-white/10 border-white/20 rounded focus:ring-primary-500 focus:ring-2"
+              />
+              <label for="privacy" class="text-sm text-secondary-300">
+                J'accepte que mes données soient traitées conformément à la 
+                <a href="/privacy" class="text-primary-400 hover:text-primary-300 underline">politique de confidentialité</a>. *
+              </label>
+            </div>
+            
+            <div class="flex items-start gap-3">
+              <input
+                type="checkbox"
+                id="age"
+                name="age"
+                required
+                class="mt-1 w-4 h-4 text-primary-600 bg-white/10 border-white/20 rounded focus:ring-primary-500 focus:ring-2"
+              />
+              <label for="age" class="text-sm text-secondary-300">
+                Je confirme avoir 18 ans ou plus et être majeur dans mon pays de résidence. *
+              </label>
+            </div>
+            
+            <button
+              type="submit"
+              class="w-full px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-semibold rounded-lg transition-all duration-300 hover:scale-105 shadow-lg"
+            >
+              📧 Envoyer le Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Contact Methods -->
+  <section class="py-20 bg-gradient-to-b from-secondary-800 to-secondary-900">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl font-bold text-white mb-6 font-elegant">Autres Moyens de Nous Contacter</h2>
+        <p class="text-xl text-secondary-300 max-w-3xl mx-auto">
+          Choisissez le mode de communication qui vous convient le mieux
+        </p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="card text-center group hover:border-primary-500/50">
+          <div class="w-20 h-20 bg-gradient-to-br from-primary-500/20 to-primary-600/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+            <span class="text-3xl">💬</span>
+          </div>
+          <h3 class="text-xl font-semibold text-white mb-4 font-elegant">Chat en Direct</h3>
+          <p class="text-secondary-300 mb-6">
+            Posez vos questions en temps réel via notre chat intégré
+          </p>
+          <button class="btn-primary">
+            💬 Démarrer le Chat
+          </button>
+        </div>
+        
+        <div class="card text-center group hover:border-primary-500/50">
+          <div class="w-20 h-20 bg-gradient-to-br from-sensual-500/20 to-sensual-600/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+            <span class="text-3xl">📞</span>
+          </div>
+          <h3 class="text-xl font-semibold text-white mb-4 font-elegant">Support Téléphonique</h3>
+          <p class="text-secondary-300 mb-6">
+            Appelez-nous pour un support personnalisé et immédiat
+          </p>
+          <a href="tel:+33123456789" class="btn-secondary">
+            📞 Appeler Maintenant
+          </a>
+        </div>
+        
+        <div class="card text-center group hover:border-primary-500/50">
+          <div class="w-20 h-20 bg-gradient-to-br from-secondary-500/20 to-secondary-600/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+            <span class="text-3xl">📋</span>
+          </div>
+          <h3 class="text-xl font-semibold text-white mb-4 font-elegant">FAQ Complète</h3>
+          <p class="text-secondary-300 mb-6">
+            Consultez nos réponses aux questions les plus fréquentes
+          </p>
+          <a href="/faq" class="btn-secondary">
+            📋 Consulter la FAQ
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Response Time Info -->
+  <section class="py-20 bg-gradient-to-r from-primary-900 to-secondary-900">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl font-bold text-white mb-6 font-elegant">
+        Temps de Réponse Garantis
+      </h2>
+      <p class="text-xl text-primary-200 mb-10 max-w-3xl mx-auto leading-relaxed">
+        Nous nous engageons à vous répondre rapidement pour toutes vos questions sur l'exploration érotique 
+        et le bien-être sexuel. <span class="text-white font-semibold">Votre satisfaction est notre priorité.</span>
+      </p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="text-4xl font-bold text-white mb-2">📧</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Email</h3>
+          <p class="text-primary-200">Réponse sous 24-48h</p>
+        </div>
+        
+        <div class="text-center">
+          <div class="text-4xl font-bold text-white mb-2">💬</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Chat</h3>
+          <p class="text-primary-200">Réponse immédiate</p>
+        </div>
+        
+        <div class="text-center">
+          <div class="text-4xl font-bold text-white mb-2">📞</div>
+          <h3 class="text-xl font-semibold text-white mb-2">Téléphone</h3>
+          <p class="text-primary-200">Réponse immédiate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const contactForm = document.getElementById('contact-form');
+    
+    if (contactForm) {
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        const formData = new FormData(e.target as HTMLFormElement);
+        const formDataObj = Object.fromEntries(formData.entries());
+        
+        try {
+          const response = await fetch('/api/contact', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(formDataObj),
+          });
+          
+          if (response.ok) {
+            alert('Merci pour votre message ! Nous vous répondrons dans les plus brefs délais.');
+            (e.target as HTMLFormElement).reset();
+          } else {
+            alert('Une erreur est survenue lors de l\'envoi. Veuillez réessayer.');
+          }
+        } catch (error) {
+          console.error('Contact form error:', error);
+          alert('Une erreur est survenue lors de l\'envoi. Veuillez réessayer.');
+        }
+      });
+    }
+    
+    // Form validation styling
+    const inputs = document.querySelectorAll('input, textarea, select');
+    inputs.forEach(input => {
+      input.addEventListener('blur', () => {
+        if (input.hasAttribute('required') && !input.value) {
+          input.classList.add('border-red-500');
+        } else {
+          input.classList.remove('border-red-500');
+        }
+      });
+      
+      input.addEventListener('input', () => {
+        if (input.value) {
+          input.classList.remove('border-red-500');
+        }
+      });
+    });
+  });
+</script>
+
